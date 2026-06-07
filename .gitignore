@@ -1,0 +1,24 @@
+# Build output
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.dll
+
+# Visual Studio cache
+.vs/
+*.VC.db
+*.suo
+*.user
+ipch/
+*.pch
+
+# Video files (too large for GitHub)
+video_files/
+*.mp4
